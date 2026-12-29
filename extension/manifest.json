@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Nachhall · AI Studio → dot",
   "description": "使用同一浏览器里已经登录的两个账号，自动把已打开的 AI Studio 文本对话增量发送到你确认的 dot。",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "minimum_chrome_version": "120",
   "permissions": ["storage", "scripting", "alarms"],
   "host_permissions": ["https://aistudio.google.com/*", "https://chatgpt.com/*"],

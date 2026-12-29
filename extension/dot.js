@@ -29,10 +29,20 @@ export function composer(doc) {
     ) ||
     [...doc.querySelectorAll('input[type=file]')].some((input) => input.files?.length > 0) ||
     !!editor?.querySelector('img,[contenteditable=false]')
+  // The dot page also mounts an inactive chat frame. Only skip it when
+  // both the accessibility tree and browser layout mark it as inactive.
+  const hasDialog = [...doc.querySelectorAll('[role=dialog],dialog[open]')].some(
+    (dialog) =>
+      dialog.matches('dialog[open]') ||
+      dialog.getAttribute('aria-modal') !== 'false' ||
+      !dialog.closest('[hidden],[inert],[aria-hidden="true"]') ||
+      dialog.getClientRects().length > 0,
+  )
   const busy =
     button?.getAttribute('aria-busy') === 'true' ||
+    hasDialog ||
     !!doc.querySelector(
-      '[role=dialog],dialog[open],button[aria-label*="Stop generating" i],button[aria-label*="停止生成"],[data-testid="stop-button"]',
+      'button[aria-label*="Stop generating" i],button[aria-label*="停止生成"],[data-testid="stop-button"]',
     )
   const ambiguous = editors.length !== 1 || buttons.length !== 1
   return {

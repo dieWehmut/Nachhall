@@ -151,6 +151,38 @@ test('a different account, nonempty draft, user focus or revoked permission prev
   assert.equal(await call(async () => ++checks === 1), 'uncertain')
   assert.equal(clicks.length, 0)
 })
+test('an inactive non-modal chat frame does not block the active dot editor', async () => {
+  const { doc, clicks } = simulatedDot()
+  doc.body.insertAdjacentHTML(
+    'beforeend',
+    '<aside inert><section role="dialog" aria-modal="false"></section></aside>',
+  )
+  assert.equal(composer(doc).busy, false)
+  assert.equal(
+    await submit(doc, '/dots/aa~bb', 'Example', 'test-only', async () => true),
+    'submitted',
+  )
+  assert.deepEqual(clicks, ['test-only'])
+})
+test('actual dialogs, visible overlays and active generation still stop delivery', () => {
+  const { doc } = simulatedDot()
+  const host = doc.createElement('aside')
+  doc.body.append(host)
+  for (const html of [
+    '<section role="dialog" aria-modal="false"></section>',
+    '<section role="dialog" aria-modal="true"></section>',
+    '<dialog open></dialog>',
+    '<button aria-label="Stop generating"></button>',
+  ]) {
+    host.innerHTML = html
+    assert.equal(composer(doc).blocked, true)
+  }
+  host.setAttribute('aria-hidden', 'true')
+  host.innerHTML = '<section role="dialog" aria-modal="false"></section>'
+  assert.equal(composer(doc).blocked, false)
+  host.firstElementChild.getClientRects = () => [{}]
+  assert.equal(composer(doc).blocked, true)
+})
 test('only named dots with a full path can be targets', () => {
   assert.equal(dotName(docOf('<button aria-label="Open Test’s profile"></button>')), 'Test')
   assert(!isDotRoute('/dots'))
