@@ -1,0 +1,13 @@
+node_modules/
+.private/
+*.db*
+*.sqlite*
+*.log
+.env*
+coverage/
+*.zip
+*.tgz
+data/
+tmp/
+*.pem
+*.key

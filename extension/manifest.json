@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Nachhall · AI Studio → dot",
+  "description": "使用同一浏览器里已经登录的两个账号，自动把已打开的 AI Studio 文本对话增量发送到你确认的 dot。",
+  "version": "0.2.0",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "scripting", "alarms"],
+  "host_permissions": ["https://aistudio.google.com/*", "https://chatgpt.com/*"],
+  "action": { "default_title": "Nachhall", "default_popup": "popup.html" },
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["https://aistudio.google.com/*", "https://chatgpt.com/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["core.js", "dot.js", "extract.js", "route.js", "text.js"],
+      "matches": ["https://aistudio.google.com/*", "https://chatgpt.com/*"]
+    }
+  ]
+}

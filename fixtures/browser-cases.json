@@ -1,0 +1,1612 @@
+{
+  "chunks": [
+    {
+      "text": "Привет мир こんにちは 你好 🎵 café Ωμέγα",
+      "limit": 7
+    },
+    {
+      "text": "😀😃😄😁😆😅😂🤣😀😃😄😁😆😅😂🤣",
+      "limit": 10
+    },
+    {
+      "text": "\r\n  αβγ\r\n\tδεζ\r\n    ηθι",
+      "limit": 7
+    },
+    {
+      "text": "café näive résumé",
+      "limit": 7
+    },
+    {
+      "text": "测试，标点。文本：分块；边界！继续？",
+      "limit": 8
+    },
+    {
+      "text": "https://例え.jp/路径/é/αβγ?q=测试&r=終",
+      "limit": 8
+    },
+    {
+      "text": "```é```𝄞```ü```",
+      "limit": 4
+    },
+    {
+      "text": "A\"B\\C é中😀 quotes back",
+      "limit": 7
+    },
+    {
+      "text": "مرحبا 123 שלום 456",
+      "limit": 7
+    },
+    {
+      "text": "𠀀𠀁𠀂𠀃𠀄𠀅𠀆𠀇𠀈𠀉𠀊𠀋𠀌𠀍𠀎𠀏𠀐𠀑𠀒𠀓",
+      "limit": 7
+    }
+  ],
+  "export": [
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "user",
+              "text": "Hello."
+            },
+            {
+              "role": "model",
+              "text": "Hi."
+            }
+          ]
+        }
+      },
+      "accepted": true
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "user",
+              "text": "ping"
+            },
+            {
+              "role": "model",
+              "text": "thinking",
+              "isThought": true
+            },
+            {
+              "role": "model",
+              "text": "pong",
+              "finishReason": "STOP"
+            }
+          ]
+        }
+      },
+      "accepted": true
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "user",
+              "text": "hi"
+            },
+            {
+              "role": "model",
+              "parts": [
+                {
+                  "thought": true,
+                  "text": "private"
+                },
+                {
+                  "text": "visible"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "accepted": true
+    },
+    {
+      "raw": {},
+      "accepted": false
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "user",
+              "text": "hi"
+            }
+          ]
+        }
+      },
+      "accepted": false
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "model",
+              "text": "hi"
+            }
+          ]
+        }
+      },
+      "accepted": false
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "system",
+              "text": "x"
+            }
+          ]
+        }
+      },
+      "accepted": false
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "user",
+              "parts": [
+                {
+                  "functionCall": {
+                    "name": "test"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "model",
+              "text": "ok",
+              "finishReason": "STOP"
+            }
+          ]
+        }
+      },
+      "accepted": false
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "user",
+              "text": "..."
+            },
+            {
+              "role": "model",
+              "text": "...",
+              "finishReason": "MAX_TOKENS"
+            }
+          ]
+        }
+      },
+      "accepted": false
+    },
+    {
+      "raw": {
+        "chunkedPrompt": {
+          "chunks": [
+            {
+              "role": "user",
+              "text": "x"
+            },
+            {
+              "role": "model",
+              "text": ""
+            }
+          ]
+        }
+      },
+      "accepted": false
+    }
+  ],
+  "guard": [
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": false,
+        "draft": "",
+        "attachments": false,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": true
+    },
+    {
+      "state": {
+        "connected": false,
+        "matched": true,
+        "busy": false,
+        "draft": "",
+        "attachments": false,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": false,
+        "busy": false,
+        "draft": "",
+        "attachments": false,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": true,
+        "draft": "",
+        "attachments": false,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": false,
+        "draft": "draft text",
+        "attachments": false,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": false,
+        "draft": " ",
+        "attachments": false,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": false,
+        "draft": "",
+        "attachments": true,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": false,
+        "draft": "",
+        "attachments": false,
+        "ambiguous": true,
+        "online": true,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": false,
+        "draft": "",
+        "attachments": false,
+        "ambiguous": false,
+        "online": false,
+        "confirmed": true
+      },
+      "allowed": false
+    },
+    {
+      "state": {
+        "connected": true,
+        "matched": true,
+        "busy": false,
+        "draft": "",
+        "attachments": false,
+        "ambiguous": false,
+        "online": true,
+        "confirmed": false
+      },
+      "allowed": false
+    }
+  ],
+  "pin": [
+    {
+      "pinned": {
+        "source": "fake-source-a",
+        "target": "fake-target-a",
+        "route": "fake-route-a"
+      },
+      "live": {
+        "source": "fake-source-a",
+        "target": "fake-target-a",
+        "route": "fake-route-a"
+      },
+      "allowed": true
+    },
+    {
+      "pinned": {
+        "source": "src-a",
+        "target": "tgt-a",
+        "route": "route-a"
+      },
+      "live": {
+        "source": "src-a",
+        "target": "tgt-b",
+        "route": "route-a"
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "fake-source-pinned",
+        "target": "fake-target-1",
+        "route": "fake-route-1"
+      },
+      "live": {
+        "source": "fake-source-changed",
+        "target": "fake-target-1",
+        "route": "fake-route-1"
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "fake-src-a1",
+        "target": "fake-tgt-b2",
+        "route": "/demo/alpha"
+      },
+      "live": {
+        "source": "fake-src-a1",
+        "target": "fake-tgt-b2",
+        "route": "/demo/beta"
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "src_fake_a",
+        "target": "",
+        "route": "rt_fake_a"
+      },
+      "live": {
+        "source": "src_fake_a",
+        "target": "",
+        "route": "rt_fake_a"
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "",
+        "target": "label-b",
+        "route": "label-r"
+      },
+      "live": {
+        "source": "",
+        "target": "label-b",
+        "route": "label-r"
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "alpha",
+        "target": "beta",
+        "route": ""
+      },
+      "live": {
+        "source": "alpha",
+        "target": "beta",
+        "route": ""
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "label-a",
+        "target": "beta",
+        "route": "route-x"
+      },
+      "live": {
+        "source": "label-a",
+        "target": "Beta",
+        "route": "route-x"
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "src-7f3a",
+        "target": "tgt-2b91",
+        "route": "route-01"
+      },
+      "live": {
+        "source": "src-7f3a  ",
+        "target": "tgt-2b91",
+        "route": "route-01"
+      },
+      "allowed": false
+    },
+    {
+      "pinned": {
+        "source": "src-label-A",
+        "target": "dst-label-A",
+        "route": "route-alpha"
+      },
+      "live": {
+        "source": "src-label-A",
+        "target": "dst-label-B",
+        "route": "route-beta"
+      },
+      "allowed": false
+    }
+  ],
+  "reply": [
+    {
+      "html": "<ms-cmark-node><p>Hello synthetic paragraph wrapped across lines.</p></ms-cmark-node>",
+      "expected": "Hello synthetic paragraph wrapped across lines."
+    },
+    {
+      "html": "<ms-cmark-node><pre><code>a &lt; b</code></pre></ms-cmark-node>",
+      "expected": "a < b"
+    },
+    {
+      "html": "<ms-thought-chunk>private</ms-thought-chunk>",
+      "expected": null
+    },
+    {
+      "html": "<ms-cmark-node hidden>Synthetic hidden copy</ms-cmark-node>",
+      "expected": null
+    },
+    {
+      "html": "<ms-function-call>f()</ms-function-call><ms-cmark-node>hi</ms-cmark-node>",
+      "expected": null
+    },
+    {
+      "html": "<ms-cmark-node><img src=\"x\" alt=\"\"></ms-cmark-node>",
+      "expected": null
+    },
+    {
+      "html": "<ms-cmark-node>café</ms-cmark-node>",
+      "expected": "café"
+    },
+    {
+      "html": "<ms-cmark-node>Alpha <ms-cmark-node>beta</ms-cmark-node> gamma</ms-cmark-node>",
+      "expected": "Alpha beta gamma"
+    },
+    {
+      "html": "<ol><li><ms-cmark-node>One</ms-cmark-node></li><li><ms-cmark-node>Two</ms-cmark-node></li></ol>",
+      "expected": "Two"
+    },
+    {
+      "html": "<span>Label</span>",
+      "expected": null
+    }
+  ],
+  "route": [
+    {
+      "url": "https://aistudio.google.com/prompts/abc123?x=1#top",
+      "id": "abc123"
+    },
+    {
+      "url": "https://aistudio.google.com/app/u/1/prompts/test_id-123",
+      "id": "test_id-123"
+    },
+    {
+      "url": "https://aistudio.google.com.evil.test/prompts/AbC_123-xyz",
+      "id": null
+    },
+    {
+      "url": "http://aistudio.google.com/prompts/abc123",
+      "id": null
+    },
+    {
+      "url": "https://aistudio.google.com/app/new_chat",
+      "id": null
+    },
+    {
+      "url": "https://user:pass@aistudio.google.com/prompts/AbC123",
+      "id": null
+    },
+    {
+      "url": "https://aistudio.google.com/prompts/abc%2Fdef",
+      "id": null
+    },
+    {
+      "url": "https://aistudio.google.com/app/prompts/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "url": "https://aistudio.google.com/prompts/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": null
+    },
+    {
+      "url": "https://aistudio.google.com:8443/prompts/abc_123-XYZ",
+      "id": null
+    }
+  ],
+  "source": [
+    {
+      "html": "<p>请检查这份合同中的风险条款。</p>",
+      "expected": "请检查这份合同中的风险条款。"
+    },
+    {
+      "html": "<p>Hi 👋🌙</p>",
+      "expected": "Hi 👋🌙"
+    },
+    {
+      "html": "<pre><code>a\n\n    b</code></pre>",
+      "expected": "\n    b"
+    },
+    {
+      "html": "<div class=\"toolbar\"><button type=\"button\">Copy</button><button type=\"button\">Retry</button><input type=\"hidden\" name=\"turn-id\" value=\"1\"></div>",
+      "expected": null
+    },
+    {
+      "html": "<span hidden>secret</span>",
+      "expected": null
+    },
+    {
+      "html": "<ms-thought-chunk>thinking through the request</ms-thought-chunk>",
+      "expected": null
+    },
+    {
+      "html": "<textarea placeholder=\"Synthetic\"></textarea><button>Send</button>",
+      "expected": null
+    },
+    {
+      "html": "<ms-attachment data-name=\"file\"></ms-attachment>",
+      "expected": null
+    },
+    {
+      "html": "<p>Hello <strong>world</strong></p>",
+      "expected": "Hello world"
+    },
+    {
+      "html": "<p>First line<br>Second line</p>",
+      "expected": "First line\nSecond line"
+    }
+  ],
+  "target": [
+    {
+      "path": "/dots",
+      "ok": true
+    },
+    {
+      "path": "/dots/",
+      "ok": true
+    },
+    {
+      "path": "/dots/a1b2c3",
+      "ok": true
+    },
+    {
+      "path": "/dots/example-handle/",
+      "ok": true
+    },
+    {
+      "path": "/c/abc123",
+      "ok": false
+    },
+    {
+      "path": "/settings",
+      "ok": false
+    },
+    {
+      "path": "/dots/profile/edit",
+      "ok": false
+    },
+    {
+      "path": "/dots/abc%2Fdef",
+      "ok": false
+    },
+    {
+      "path": "//",
+      "ok": false
+    },
+    {
+      "path": "/share/",
+      "ok": false
+    }
+  ],
+  "turns": [
+    {
+      "before": [],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        }
+      ],
+      "expected": [
+        {
+          "op": "add",
+          "index": 0,
+          "turn": {
+            "role": "user",
+            "text": "hi"
+          }
+        },
+        {
+          "op": "add",
+          "index": 1,
+          "turn": {
+            "role": "model",
+            "text": "hello"
+          }
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        }
+      ],
+      "expected": []
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "a"
+        },
+        {
+          "role": "model",
+          "text": "b"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "a"
+        },
+        {
+          "role": "model",
+          "text": "b"
+        },
+        {
+          "role": "user",
+          "text": "c"
+        }
+      ],
+      "expected": [
+        {
+          "op": "add",
+          "index": 2,
+          "turn": {
+            "role": "user",
+            "text": "c"
+          }
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "old prompt"
+        },
+        {
+          "role": "model",
+          "text": "old reply"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "old prompt revised"
+        },
+        {
+          "role": "model",
+          "text": "old reply"
+        }
+      ],
+      "expected": [
+        {
+          "op": "edit",
+          "index": 0,
+          "turn": {
+            "role": "user",
+            "text": "old prompt revised"
+          }
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "a"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "b"
+        }
+      ],
+      "expected": [
+        {
+          "op": "edit",
+          "index": 1,
+          "turn": {
+            "role": "model",
+            "text": "b"
+          }
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        }
+      ],
+      "after": [
+        {
+          "role": "model",
+          "text": "hi"
+        }
+      ],
+      "expected": [
+        {
+          "op": "edit",
+          "index": 0,
+          "turn": {
+            "role": "model",
+            "text": "hi"
+          }
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "ok"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "ok 😊"
+        }
+      ],
+      "expected": [
+        {
+          "op": "edit",
+          "index": 1,
+          "turn": {
+            "role": "model",
+            "text": "ok 😊"
+          }
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "u1"
+        },
+        {
+          "role": "model",
+          "text": "m1"
+        },
+        {
+          "role": "user",
+          "text": "u2"
+        },
+        {
+          "role": "model",
+          "text": "m2"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "u1"
+        },
+        {
+          "role": "model",
+          "text": "m1"
+        }
+      ],
+      "expected": [
+        {
+          "op": "remove",
+          "index": 2
+        },
+        {
+          "op": "remove",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "a"
+        },
+        {
+          "role": "model",
+          "text": "b"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "x"
+        },
+        {
+          "role": "user",
+          "text": "a"
+        },
+        {
+          "role": "model",
+          "text": "b"
+        }
+      ],
+      "expected": [
+        {
+          "op": "edit",
+          "index": 0,
+          "turn": {
+            "role": "user",
+            "text": "x"
+          }
+        },
+        {
+          "op": "edit",
+          "index": 1,
+          "turn": {
+            "role": "user",
+            "text": "a"
+          }
+        },
+        {
+          "op": "add",
+          "index": 2,
+          "turn": {
+            "role": "model",
+            "text": "b"
+          }
+        }
+      ]
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "ok"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": " ok "
+        }
+      ],
+      "expected": [
+        {
+          "op": "edit",
+          "index": 1,
+          "turn": {
+            "role": "model",
+            "text": " ok "
+          }
+        }
+      ]
+    }
+  ],
+  "backoff": [
+    {
+      "failures": 0,
+      "ms": 5000
+    },
+    {
+      "failures": 1,
+      "ms": 10000
+    },
+    {
+      "failures": 2,
+      "ms": 20000
+    },
+    {
+      "failures": 3,
+      "ms": 40000
+    },
+    {
+      "failures": 4,
+      "ms": 80000
+    },
+    {
+      "failures": 5,
+      "ms": 160000
+    },
+    {
+      "failures": 6,
+      "ms": 300000
+    },
+    {
+      "failures": 1000,
+      "ms": 300000
+    },
+    {
+      "failures": -1,
+      "ms": null
+    },
+    {
+      "failures": 0.5,
+      "ms": null
+    }
+  ],
+  "badge": [
+    {
+      "n": 0,
+      "expected": ""
+    },
+    {
+      "n": 1,
+      "expected": "1"
+    },
+    {
+      "n": 9,
+      "expected": "9"
+    },
+    {
+      "n": 10,
+      "expected": "10"
+    },
+    {
+      "n": 99,
+      "expected": "99"
+    },
+    {
+      "n": 100,
+      "expected": "99+"
+    },
+    {
+      "n": 500,
+      "expected": "99+"
+    },
+    {
+      "n": -1,
+      "expected": null
+    },
+    {
+      "n": 0.5,
+      "expected": null
+    },
+    {
+      "n": 9007199254740992,
+      "expected": null
+    }
+  ],
+  "draft": [
+    {
+      "draft": "",
+      "block": false
+    },
+    {
+      "draft": "‍",
+      "block": true
+    },
+    {
+      "draft": "\n",
+      "block": true
+    },
+    {
+      "draft": "\t",
+      "block": true
+    },
+    {
+      "draft": "　",
+      "block": true
+    },
+    {
+      "draft": "🙂",
+      "block": true
+    },
+    {
+      "draft": "unsent text",
+      "block": true
+    },
+    {
+      "draft": " ",
+      "block": true
+    },
+    {
+      "draft": "~~~",
+      "block": true
+    },
+    {
+      "draft": "مرحبا، عالم؟!",
+      "block": true
+    }
+  ],
+  "editor": [
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p><br></p></div><button aria-label='发送' disabled></button>",
+      "ready": true
+    },
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p><br></p></div><button aria-label='Send message' disabled></button>",
+      "ready": true
+    },
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p>Draft message</p></div><button aria-label='发送'></button>",
+      "ready": false
+    },
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p><br></p></div><button aria-label='发送' disabled></button><button aria-label='发送' disabled></button>",
+      "ready": false
+    },
+    {
+      "html": "<button aria-label='发送' disabled></button>",
+      "ready": false
+    },
+    {
+      "html": "<div contenteditable=\"false\" class=\"ProseMirror\"><p><br></p></div><button aria-label=\"发送\" disabled></button>",
+      "ready": false
+    },
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p><br></p></div><div contenteditable='true' class='ProseMirror'><p><br></p></div><button aria-label='发送' disabled></button>",
+      "ready": false
+    },
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p><br></p></div>",
+      "ready": false
+    },
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p><br></p></div><button aria-label='发送' disabled></button><div role='dialog' aria-modal='true' open></div>",
+      "ready": false
+    },
+    {
+      "html": "<div contenteditable='true' class='ProseMirror'><p><br></p></div><button aria-label='发送' disabled></button><button aria-label='Stop generating'></button>",
+      "ready": false
+    }
+  ],
+  "role": [
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'><div class='turn-content'><span>hello</span></div></div></div>",
+      "ok": true
+    },
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'></div></div>",
+      "ok": false
+    },
+    {
+      "html": "<div class=\"chat-turn-container user\"><div class=\"other\">X</div></div>",
+      "ok": false
+    },
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'><div class='turn-content'><span>hello</span></div></div></div><div class=\"chat-turn-container model\">Y</div>",
+      "ok": false
+    },
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'><div class='turn-content'>X</div><div class=\"turn-content\">Y</div></div></div>",
+      "ok": false
+    },
+    {
+      "html": "<div class='chat-turn-container user' aria-busy='true'><div class='user-prompt-container'><div class='turn-content'>hello</div></div></div>",
+      "ok": false
+    },
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'><div class='turn-content' style='display:none'>hidden</div></div></div>",
+      "ok": false
+    },
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'><div class='turn-content'>   </div></div></div>",
+      "ok": false
+    },
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'><div class='turn-content'><button>Click</button></div></div></div>",
+      "ok": false
+    },
+    {
+      "html": "<div class='chat-turn-container user'><div class='user-prompt-container'><div class='turn-content'>&lt;b&gt;hello&lt;/b&gt;</div></div></div>",
+      "ok": true
+    }
+  ],
+  "safe": [
+    {
+      "html": "Text<button>Pause</button>",
+      "expected": "Text"
+    },
+    {
+      "html": "<span hidden>excluded</span>Nachhall QA",
+      "expected": "Nachhall QA"
+    },
+    {
+      "html": "<p>Check aria-hidden exclusion.</p><span aria-hidden=\"true\">Excluded text</span>",
+      "expected": "Check aria-hidden exclusion."
+    },
+    {
+      "html": "<textarea>Draft</textarea>Exact reply",
+      "expected": "Exact reply"
+    },
+    {
+      "html": "<div class=\"turn-content\"><p>Style rule applied.</p><style>.note{display:none}</style></div>",
+      "expected": "Style rule applied."
+    },
+    {
+      "html": "<p>Visible answer text</p><script type=\"application/json\">{\"note\":\"inert\"}</script>",
+      "expected": "Visible answer text"
+    },
+    {
+      "html": "<div class=\"turn-content\"><p>Toolbar ready</p><div role=\"toolbar\" style=\"display:none\"><button>Bold</button></div></div>",
+      "expected": "Toolbar ready"
+    },
+    {
+      "html": "<div class=\"toolbar\"><button>Copy</button></div><div class=\"turn-content\">Hello Nachhall</div>",
+      "expected": "Hello Nachhall"
+    },
+    {
+      "html": "<div class=\"turn-content\"><ms-thought-chunk>draft reasoning</ms-thought-chunk><p>Visible answer.</p></div>",
+      "expected": "Visible answer."
+    },
+    {
+      "html": "<div class=\"turn-content\"><p>检查输入占位符</p><input type=\"text\" placeholder=\"请输入内容\" aria-hidden=\"true\"></div>",
+      "expected": "检查输入占位符"
+    }
+  ],
+  "screen": [
+    {
+      "html": "<div class=\"google-account-control\"><button type=\"button\" class=\"account-switcher-button\" aria-label=\"切换 Google 账号：测试用户 user@example.test\"><span aria-hidden=\"true\">测试用户</span><span class=\"account-email\">user@example.test</span></button></div>",
+      "valid": true
+    },
+    {
+      "html": "<div class=\"account-switcher\"><button class=\"account-switcher-button\" type=\"button\" aria-label=\"Google Account: Test User (user@example.test)\"><span aria-hidden=\"true\">TU</span></button></div>",
+      "valid": true
+    },
+    {
+      "html": "<div class=\"google-account\" data-email=\"user@example.test\"><span class=\"account-email\">user@example.test</span></div>",
+      "valid": false
+    },
+    {
+      "html": "<button class=\"account-switcher-button\" type=\"button\"><span class=\"avatar\">U</span><span class=\"email\">user@example.test</span></button>",
+      "valid": false
+    },
+    {
+      "html": "<button class=\"account-switcher-button\" type=\"button\" aria-label=\"\"><span>user@example.test</span></button>",
+      "valid": false
+    },
+    {
+      "html": "<div class=\"google-account-control\"><button type=\"button\" class=\"account-switcher-button\" aria-label=\"切换 Google 账号：测试用户 user@example.test\"><span aria-hidden=\"true\">测试用户</span><span class=\"account-email\">user@example.test</span></button></div><div class=\"account-switcher\"><button class=\"account-switcher-button\" type=\"button\" aria-label=\"Google Account: Test User (user@example.test)\"><span aria-hidden=\"true\">TU</span></button></div>",
+      "valid": false
+    },
+    {
+      "html": "<div role=\"group\" aria-label=\"Google account\"><button class=\"account-switcher\" type=\"button\" aria-label=\"Switch Google account\">user@example.test</button></div>",
+      "valid": false
+    },
+    {
+      "html": "<div class=\"account-switcher\"><div class=\"account-switcher-button\" type=\"div\" aria-label=\"Google Account: Test User (user@example.test)\"><span aria-hidden=\"true\">TU</span></div></div>",
+      "valid": false
+    },
+    {
+      "html": "<div class=\"gb_account\"><button class=\"account-switcher-button\" aria-label=\"   \"><span>user@example.test</span></button></div>",
+      "valid": false
+    },
+    {
+      "html": "<button class=\"account-switcher-button\"><span aria-label=\"user@example.test\">A</span></button>",
+      "valid": false
+    }
+  ],
+  "tab": [
+    {
+      "tabs": [
+        {
+          "id": 7
+        }
+      ],
+      "expected": 7
+    },
+    {
+      "tabs": [],
+      "expected": null
+    },
+    {
+      "tabs": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ],
+      "expected": null
+    },
+    {
+      "tabs": [
+        {
+          "id": 1
+        },
+        {
+          "id": 1
+        }
+      ],
+      "expected": 1
+    },
+    {
+      "tabs": [
+        {
+          "id": 3
+        },
+        null,
+        {
+          "id": 3
+        }
+      ],
+      "expected": null
+    },
+    {
+      "tabs": [
+        {
+          "id": "1"
+        }
+      ],
+      "expected": null
+    },
+    {
+      "tabs": [
+        {
+          "id": 0
+        }
+      ],
+      "expected": null
+    },
+    {
+      "tabs": [
+        {
+          "id": -1
+        }
+      ],
+      "expected": null
+    },
+    {
+      "tabs": [
+        {
+          "id": 1.5
+        },
+        {
+          "id": 2.5
+        }
+      ],
+      "expected": null
+    },
+    {
+      "tabs": [
+        {
+          "title": "x"
+        }
+      ],
+      "expected": null
+    }
+  ],
+  "transition": [
+    {
+      "before": [],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        }
+      ],
+      "expected": "save"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        },
+        {
+          "role": "user",
+          "text": "ping"
+        }
+      ],
+      "expected": "save"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "hello"
+        }
+      ],
+      "expected": "same"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "Run QA on Nachhall."
+        },
+        {
+          "role": "model",
+          "text": "Checking snapshot."
+        },
+        {
+          "role": "user",
+          "text": "Thanks."
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "Run QA on Nachhall."
+        },
+        {
+          "role": "model",
+          "text": "Checking snapshot."
+        }
+      ],
+      "expected": "partial"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "a"
+        },
+        {
+          "role": "model",
+          "text": "b"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "a"
+        },
+        {
+          "role": "model",
+          "text": "c"
+        }
+      ],
+      "expected": "save"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "a"
+        },
+        {
+          "role": "model",
+          "text": "b"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "x"
+        },
+        {
+          "role": "model",
+          "text": "y"
+        }
+      ],
+      "expected": "partial"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "q1"
+        },
+        {
+          "role": "model",
+          "text": "a1"
+        },
+        {
+          "role": "user",
+          "text": "q2"
+        },
+        {
+          "role": "model",
+          "text": "a2"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "q2"
+        },
+        {
+          "role": "model",
+          "text": "a2"
+        },
+        {
+          "role": "user",
+          "text": "q3"
+        },
+        {
+          "role": "model",
+          "text": "a3"
+        }
+      ],
+      "expected": "partial"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "p"
+        },
+        {
+          "role": "model",
+          "text": "q"
+        }
+      ],
+      "after": [],
+      "expected": "partial"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "ok"
+        }
+      ],
+      "after": [
+        {
+          "role": "model",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "ok"
+        }
+      ],
+      "expected": "save"
+    },
+    {
+      "before": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "ok"
+        }
+      ],
+      "after": [
+        {
+          "role": "user",
+          "text": "hi"
+        },
+        {
+          "role": "model",
+          "text": "ok"
+        },
+        {
+          "role": "user",
+          "text": "你好"
+        },
+        {
+          "role": "model",
+          "text": "こんにちは"
+        }
+      ],
+      "expected": "save"
+    }
+  ]
+}

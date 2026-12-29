@@ -1,0 +1,31 @@
+{
+  "name": "nachhall",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14"
+  },
+  "scripts": {
+    "start": "node src/cli.ts serve",
+    "demo": "node scripts/demo.ts",
+    "test": "node --test test/*.test.ts test/*.test.js",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^24.19.5",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "jose": "6.3.1"
+  },
+  "license": "MIT",
+  "description": "Sync opened Google AI Studio text chats to a ChatGPT dot in the same browser profile.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dieWehmut/Nachhall.git"
+  }
+}

@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  width: 362px;
+  margin: 0;
+  color: #173631;
+  background: #f7f7f1;
+  font:
+    14px/1.55 system-ui,
+    'Microsoft YaHei',
+    sans-serif;
+}
+header,
+.brand,
+.account,
+#metrics {
+  display: flex;
+  align-items: center;
+}
+header {
+  background: #143c37;
+  color: #fff;
+  justify-content: space-between;
+  padding: 19px 20px;
+}
+.brand {
+  gap: 9px;
+  font:
+    600 24px Georgia,
+    serif;
+  letter-spacing: -0.65px;
+}
+svg {
+  color: #b9e4b8;
+}
+#state {
+  color: #f2f7ee;
+  font-size: 12px;
+}
+#state::before {
+  content: '';
+  display: inline-block;
+  margin-right: 7px;
+  width: 7px;
+  height: 7px;
+  background: #c2cbc9;
+  border-radius: 50%;
+}
+body.on #state::before {
+  background: #adf5a7;
+}
+main {
+  padding: 20px;
+}
+h1 {
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 0;
+}
+p {
+  margin: 5px 0 16px;
+  color: #4c605b;
+}
+section {
+  background: #fff;
+  border: 1px solid #dde3dd;
+  border-radius: 15px;
+}
+button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  border: 0;
+  border-radius: 10px;
+  color: inherit;
+}
+.account {
+  width: 100%;
+  background: transparent;
+  padding: 13px;
+  text-align: left;
+  gap: 12px;
+}
+.account + .account {
+  border-top: 1px solid #e8ebe6;
+}
+.account {
+  border-radius: 0;
+}
+.account:first-child {
+  border-radius: 14px 14px 0 0;
+}
+.account:last-child {
+  border-radius: 0 0 14px 14px;
+}
+.account:hover {
+  background: #f0f5ef;
+}
+i {
+  font: 600 15px/38px system-ui;
+  text-align: center;
+  display: block;
+  min-width: 38px;
+  background: #e7eeff;
+  color: #3158ae;
+  border-radius: 12px;
+}
+#target i {
+  background: #dfefe7;
+  color: #146150;
+}
+small {
+  display: block;
+  color: #5c6965;
+  font-size: 12px;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+b {
+  margin-left: auto;
+  color: #53726a;
+}
+#metrics {
+  margin: 12px 0;
+  font-size: 13px;
+  gap: 6px;
+}
+#hint {
+  font-size: 13px;
+  margin: 14px 0;
+}
+#connect {
+  width: 100%;
+  background: #176352;
+  color: #fff;
+  padding: 12px;
+  font-size: 15px;
+}
+#connect:hover {
+  background: #0c4d40;
+}
+#connect:disabled {
+  background: #85958e;
+  cursor: default;
+}
+.on #connect {
+  background: #e3eae4;
+  color: #193e36;
+}
+#resolve {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+#resolve button {
+  padding: 8px 5px;
+  background: #fee9d5;
+  color: #7a4111;
+  font-size: 12px;
+  flex: 1;
+}
+[hidden] {
+  display: none !important;
+}
+footer {
+  color: #5c6864;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 13px;
+}
+:focus-visible {
+  outline: 3px solid #2276dc;
+  outline-offset: 2px;
+}

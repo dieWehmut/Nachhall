@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <title>Nachhall</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+          <path
+            d="M3 16h3m3-6v12m5-18v24m5-21v18m5-13v8m4-5v2"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+          /></svg
+        >Nachhall
+      </div>
+      <span id="state">正在检查</span>
+    </header>
+    <main>
+      <h1>同步到你的 dot</h1>
+      <p id="intro">在同一浏览器中登录两个账号即可连接。</p>
+      <section aria-label="同步账号">
+        <button class="account" id="source">
+          <i aria-hidden="true">AI</i
+          ><span>Google AI Studio<small id="src">检查登录状态…</small></span
+          ><b>↗</b>
+        </button>
+        <button class="account" id="target">
+          <i aria-hidden="true">●</i><span>ChatGPT · dot<small id="dest">检查登录状态…</small></span
+          ><b>↗</b>
+        </button>
+      </section>
+      <div id="metrics" hidden>
+        待发批次 <strong id="queued">0</strong>　 已提交分段 <strong id="sent">0</strong>
+      </div>
+      <p id="hint" role="status"></p>
+      <div id="resolve" hidden>
+        <button id="skip">已核对，这段已发</button><button id="retry">确认未发，重试这段</button>
+      </div>
+      <button id="connect" disabled>连接并开启自动同步</button>
+      <footer>
+        开启后，你在这个浏览器打开的已保存 AI Studio 对话会把已加载的正文和代码发送到绑定的
+        dot。保留 dot 标签页，切回 AI Studio 即可。暂停后本地记录仍保留。
+      </footer>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

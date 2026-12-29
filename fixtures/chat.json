@@ -1,0 +1,30 @@
+{
+  "title": "数字排序小示例",
+  "chunkedPrompt": {
+    "chunks": [
+      {
+        "role": "user",
+        "text": "帮我把这组数字 [42, 7, 19, 3] 从小到大排好，简单说一下思路就行。"
+      },
+      {
+        "role": "model",
+        "isThought": true,
+        "text": "SKIP_THIS"
+      },
+      {
+        "role": "model",
+        "text": "可以按升序排列：先找出最小的数，再依次往后排。结果就是 [3, 7, 19, 42] ✅",
+        "finishReason": "STOP"
+      },
+      {
+        "role": "user",
+        "text": "那用 JavaScript 写个排序函数吧，顺便在输出里加个 emoji 🎉"
+      },
+      {
+        "role": "model",
+        "text": "```js\nfunction sortNumbers(nums) {\n  return [...nums].sort((a, b) => a - b);\n}\n\nconsole.log(sortNumbers([42, 7, 19, 3])); // [3, 7, 19, 42] 🎉\n```\n这样就不会改动原来的数组，数字也会按数值大小排序。",
+        "finishReason": "STOP"
+      }
+    ]
+  }
+}
