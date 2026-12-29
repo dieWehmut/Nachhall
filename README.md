@@ -1,12 +1,20 @@
 # Nachhall
 
-把当前浏览器里打开的 Google AI Studio 文字对话同步到同一个浏览器配置文件中的 ChatGPT dot。使用两个网站自己的登录页面。扩展不接收密码，不读取 Cookie，不需要服务器、API Key、配对码或命令行。
+把 Google AI Studio 账号已保存的对话正文发送给指定的 ChatGPT dot。账号同步直接读取 Google Drive 的 AI Studio 文件夹，从 dot 所属的邮箱投递。**不需要浏览器扩展，不用逐个打开对话。**
 
-[下载浏览器扩展](https://github.com/dieWehmut/Nachhall/releases) · [MIT 许可证](LICENSE)
+[账号同步指南](account-sync/README.md) · [下载](https://github.com/dieWehmut/Nachhall/releases) · [MIT 许可证](LICENSE)
 
-这是独立的实验性浏览器扩展，与 Google、OpenAI 无隶属关系。扩展依赖网页界面，网站更新可能影响采集与投递。
+## 账号同步
 
-## 第一次使用
+1. 从 AI Studio 的历史记录进入对应的 Drive 文件夹，确认来源账号。使用另一个 Google 账号发信时，仅向该账号授予查看权限。注意文件夹内其他文件也会对它可见。
+2. 在 dot 个人资料中核对专属邮箱。发件邮箱必须是拥有该 dot 的 ChatGPT 登录邮箱。[OpenAI 邮件说明](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email)
+3. 选择[一种运行方式](account-sync/README.md)，先预检再开启。第一轮发送已保存的文字历史，后续同步新会话和追加的消息。旧消息改动时发送修订版。已删除、没有保存到该文件夹或无权访问的记录无法恢复。二进制附件、系统提示和隐藏思考内容不作为正文转发。
+
+收到 dot 的回信才能核实该批资料已被读取。邮件归档不保证逐句进入长期记忆。本项目与 Google、OpenAI 无隶属关系。
+
+## 旧版浏览器扩展（可选）
+
+旧版只处理打开的页面，受网页界面和标签页状态影响。启用账号同步后应暂停扩展，防止重复发送。
 
 **首次测试前，先关闭其他 AI Studio 对话页，只留一条无私人内容的测试对话。**
 
@@ -16,7 +24,7 @@
 
 如果账号尚未开通 dot，需要先在 ChatGPT 完成 dot 设置。[官方说明](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)介绍了可用范围。[Edge 安装说明](https://learn.microsoft.com/en-us/microsoft-edge/extensions/getting-started/extension-sideloading)和 [Chrome 安装说明](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world)可供对照。
 
-## 会同步什么
+### 旧版扩展的范围
 
 - 连接授权覆盖该 Google 账号在这个浏览器中打开的、已有固定地址的普通文字对话。首次把已加载的用户消息、回答、代码、标题和来源链接分段提交，随后只提交新增或修改的部分。重复打开未变化的内容不会新增投递。浏览器关闭时不采集。没有遍历历史列表，未加载的内容可能缺失。
 - 来源页面至少稳定约六秒后再采集。遇到未保存的新对话、流式回复、无法识别的结构、附件、工具调用或不完整页面会等待或跳过。网页版本和语言可能影响识别。来源页只显示部分历史时，首次采集无法保证整段完整。
@@ -26,7 +34,7 @@
 
 ## 验证
 
-普通使用只需上面的扩展目录。开发测试使用 Node.js 24.14+，在仓库根目录运行以下命令。
+开发测试使用 Node.js 24.14+，在仓库根目录运行以下命令。
 
 ```sh
 npm ci --ignore-scripts

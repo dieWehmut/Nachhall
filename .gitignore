@@ -11,3 +11,13 @@ data/
 tmp/
 *.pem
 *.key
+binding.json
+inventory.json
+ledger.json
+outbox.json
+chat-*.json
+*.claim
+*.new
+*.tmp
+RUN.md
+.clasp.json
